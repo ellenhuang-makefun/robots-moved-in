@@ -1,9 +1,9 @@
 import os
 
 ENTRY = (
-    "The robot pet feeder learned my cat's 5 a.m. scream "
-    "and now serves breakfast at 4:58, "
-    "so I am the only one still being trained."
+    "My smart toothbrush emailed my dentist: "
+    "'He brushed for 18 seconds on Sunday "
+    "and called it a deep clean.'"
 )
 
 
